@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Battle Arena</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Battle Arena</h1>
+    <div id="arena">
+      <div id="playerContainer">
+        <div id="playerHealthContainer">
+          <span id="playerHealthNumber">100</span>
+          <progress id="healthBarPlayer" value="100" max="100"></progress>
+        </div>
+
+        <img src="./assets/hero_6x.png" alt="" id="playerImg" />
+        <p>Aemeath</p>
+      </div>
+      <div id="monsterContainer">
+        <div id="monsterHealthContainer">
+          <span id="monsterHealthNumber">100</span>
+          <progress id="healthBarMonster" value="100" max="100"></progress>
+        </div>
+
+        <img src="./assets/monster.svg" alt="" id="monsterImg" />
+        <p>Monster</p>
+      </div>
+    </div>
+    <div id="btnContainer">
+      <button id="attackBtn">Attack</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+    <h2 id="winnerText"></h2>
+
+    <script src="main.js"></script>
+  </body>
+</html>

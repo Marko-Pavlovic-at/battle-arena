@@ -1,0 +1,91 @@
+:root {
+  --bg-color: rgb(26, 14, 32);
+  --text-color: rgb(223, 233, 184);
+  --health-bar: rgb(53, 172, 53);
+  --button-color: rgb(198, 213, 137);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+h1 {
+  text-align: center;
+}
+#arena {
+  display: flex;
+  justify-content: space-evenly;
+}
+#playerContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  align-items: center;
+}
+
+#monsterContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  align-items: center;
+}
+#healthBarPlayer {
+  background-color: var(--health-bar);
+}
+#healthBarMonster {
+  background-color: var(--health-bar);
+}
+
+#healthBarBox {
+  display: flex;
+  justify-content: space-evenly;
+}
+#btnContainer {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  margin: 2rem;
+}
+#attackBtn {
+  background-color: var(--button-color);
+  color: var(--bg-color);
+  border-radius: 5rem;
+  height: 3rem;
+}
+#resetBtn {
+  background-color: var(--button-color);
+  color: var(--bg-color);
+  border-radius: 5rem;
+  height: 3rem;
+}
+
+#heroMonsterContainer {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+#playerImg {
+  height: 120px;
+  width: 120px;
+}
+#monsterImg {
+  height: 120px;
+  width: 120px;
+}
+#winnerText {
+  display: flex;
+  justify-content: center;
+}
+#playerHealthNumber,
+#monsterHealthNumber {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+#playerHealthContainer,
+#monsterHealthContainer {
+  position: relative;
+}
